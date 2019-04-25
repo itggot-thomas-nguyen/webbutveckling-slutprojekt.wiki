@@ -1,0 +1,2 @@
+25-04-2019;
+Idag har jag kommit en del på min mobile och även fixat background bild till "welcome" delen av min sida. Kom på fler ideer som jag vill implementera, som ett lite text som säger "swipe down" så användaren vet att man kan swipe:a ner. Annars skulle man kunna tro att man ska klicka på texten vilket gör ingenting. 
